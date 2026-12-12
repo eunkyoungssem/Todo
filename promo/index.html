@@ -276,9 +276,9 @@ function renderAux(){
  if(goal)$('goal').value=goal;if(start)$('start').value=start;}
 function refreshButtons(){
  $('count').textContent=selected.size;
- document.querySelectorAll('[data-save-level]').forEach(btn=>{const id=btn.dataset.saveLevel,l=L(id),yes=levelSelected(id);
+ document.querySelectorAll('button.save[data-save-level]').forEach(btn=>{const id=btn.dataset.saveLevel,l=L(id),yes=levelSelected(id);
   btn.setAttribute('aria-pressed',String(yes));btn.textContent=yes?'✓':'+';btn.setAttribute('aria-label',`${yes?tr('Remove level from plan','단계 빼기'):tr('Add level to plan','단계 담기')}: ${l?l.label:''}`);});
- document.querySelectorAll('[data-save-quest]').forEach(btn=>{const id=btn.dataset.saveQuest,q=Q(id),yes=selected.has(id);
+ document.querySelectorAll('button.save[data-save-quest]').forEach(btn=>{const id=btn.dataset.saveQuest,q=Q(id),yes=selected.has(id);
   btn.setAttribute('aria-pressed',String(yes));btn.textContent=yes?'✓':'+';btn.setAttribute('aria-label',`${yes?tr('Remove quest from plan','퀘스트 빼기'):tr('Add quest to plan','퀘스트 담기')}: ${q?pair(q):''}`);});}
 const levelSelected=id=>{const l=L(id);return !!l&&l.questIds.length>0&&l.questIds.every(q=>selected.has(q));};
 function toggleLevel(id){const l=L(id);if(!l)return;const all=levelSelected(id);l.questIds.forEach(q=>all?selected.delete(q):selected.add(q));announce(`${l.label} · ${all?tr('removed','뺐습니다'):tr('added','담았습니다')}`);refreshButtons();renderBasket();}
