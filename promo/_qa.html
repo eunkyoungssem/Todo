@@ -7,7 +7,7 @@
 <script>
 const p=new URLSearchParams(location.search);
 const w=parseInt(p.get('w')||'1440'), h=parseInt(p.get('h')||'945'), y=parseInt(p.get('y')||'0');
-const f=document.createElement('iframe'); f.width=w; f.height=h; f.src='./';
+const f=document.createElement('iframe'); f.width=w; f.height=h; f.src='./?t='+Date.now();
 document.body.appendChild(f);
 window.__errs=[]; window.__failed=[];
 window.check=()=>{const d=f.contentDocument;return {w:w,y:y,scrollW:d.documentElement.scrollWidth,client:d.documentElement.clientWidth,
