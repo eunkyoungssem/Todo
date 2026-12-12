@@ -61,6 +61,7 @@ section[id]{scroll-margin-top:21px}
 .tag{font-size:11px;font-weight:800;background:#edf0e6;padding:4px 7px;border-radius:4px;text-align:center}
 .card h3{font-size:20px;letter-spacing:-.035em;margin:0 0 6px;line-height:1.15}
 .card p{font-size:14px;color:var(--muted);margin:0 0 14px}
+.qline{font-size:12.5px;color:var(--muted);margin:0 0 12px;line-height:1.45;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 .card .facts{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 12px}
 .fact{font-size:11px;font-weight:750;border:1px solid var(--line);border-radius:100px;padding:3px 8px;color:var(--muted)}
 .card-end{margin-top:auto;padding-top:11px;border-top:1px solid #e3e6da}
@@ -260,7 +261,7 @@ function renderQuests(){
  });
  if(!qs.length){$('questGrid').innerHTML=`<p class="lede">${tr('No quests match that filter.','조건에 맞는 퀘스트가 없습니다.')}</p>`;refreshButtons();return;}
  $('questGrid').innerHTML=qs.map(q=>{const l=L(q.level);const first=q.taskIds.map(T).filter(Boolean)[0]||{modeKey:'mix'};
-  return `<article class="card"><div class="card-top"><span class="glyph" aria-hidden="true">Q${q.no}</span><span class="tag">${l?l.label:''}</span></div><h3>${pair(q)}</h3><p>${q.taskIds.length} ${tr('tasks','태스크')} · ${fmt(q.xp)} XP</p><div class="facts"><span class="mode ${q.mode}">${modeLabel(q.mode)}</span></div><div class="card-end"><button class="textbtn" type="button" data-quest="${q.id}">${tr('Open the quest','퀘스트 열기')} ↗</button><button class="save" type="button" data-save-quest="${q.id}" aria-pressed="false" aria-label="${tr('Add quest to plan','퀘스트 담기')}"></button></div></article>`;}).join('');
+  return `<article class="card"><div class="card-top"><span class="glyph" aria-hidden="true">Q${q.no}</span><span class="tag">${l?l.label:''}</span></div><h3>${pair(q)}</h3><p>${q.taskIds.length} ${tr('tasks','태스크')} · ${fmt(q.xp)} XP</p><p class="qline">${q.taskIds.map(T).filter(Boolean).map(t=>pair(t)).join(' · ')}</p><div class="facts"><span class="mode ${q.mode}">${modeLabel(q.mode)}</span></div><div class="card-end"><button class="textbtn" type="button" data-quest="${q.id}">${tr('Open the quest','퀘스트 열기')} ↗</button><button class="save" type="button" data-save-quest="${q.id}" aria-pressed="false" aria-label="${tr('Add quest to plan','퀘스트 담기')}"></button></div></article>`;}).join('');
  refreshButtons();}
 function renderAux(){
  $('steps').innerHTML=STEPS.map((s,i)=>`<li><span aria-hidden="true">0${i+1}</span><div><strong>${pair(s.t)}</strong><p>${pair(s.b)}</p></div></li>`).join('');
