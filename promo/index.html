@@ -320,13 +320,13 @@ function buildPlan(){
  if(!t.xp){const l=L(startL);if(l){l.questIds.forEach(q=>selected.add(q));refreshButtons();renderBasket();}}
  const t2=planTotals();
  const top=t2.full.length?t2.full[t2.full.length-1]:L(startL);
- const seal=top?({'a2':[tr('Minimum tier reachable with timed practice','시간 제한 연습을 거치면 최소 기준에 닿습니다'),tr('Bronze','최소 기준')],'b1':[tr('Second tier within reach after B2 speaking practice','B2 말하기 연습을 거치면 둘째 단계가 보입니다'),tr('Silver','둘째 단계')],'b2':[tr('Third tier within reach after C1 argument work','C1 논증을 거치면 셋째 단계가 보입니다'),tr('Gold','셋째 단계')],'c12':[tr('Beyond the top tier; take the OPI or WPT for a rating','최상위 단계를 넘습니다. 등급은 OPI·WPT로 받습니다'),tr('Beyond Gold','최상위 초과')]}[top.id]||['','']):['',''];
+ const seal=top?({'prea1':[tr('Below the seal minimum; preparation starts at A2','인증 최소 기준 아래입니다. A2부터 준비가 시작됩니다'),tr('Not yet','해당 없음')],'a1':[tr('Below the seal minimum; preparation starts at A2','인증 최소 기준 아래입니다. A2부터 준비가 시작됩니다'),tr('Not yet','해당 없음')],'a2':[tr('Minimum tier reachable with timed practice','시간 제한 연습을 거치면 최소 기준에 닿습니다'),tr('Bronze','최소 기준')],'b1':[tr('Second tier within reach after B2 speaking practice','B2 말하기 연습을 거치면 둘째 단계가 보입니다'),tr('Silver','둘째 단계')],'b2':[tr('Third tier within reach after C1 argument work','C1 논증을 거치면 셋째 단계가 보입니다'),tr('Gold','셋째 단계')],'c12':[tr('Beyond the top tier; take the OPI or WPT for a rating','최상위 단계를 넘습니다. 등급은 OPI·WPT로 받습니다'),tr('Beyond Gold','최상위 초과')]}[top.id]||['','']):['',''];
  const r=$('result');
  r.innerHTML=`<strong>${tr('Sample plan','예시 계획')} · ${pair(p.t)}</strong>
  <p class="big">${t2.credits.toFixed(2)} ${tr('credits','학점')} · ${fmt(t2.xp)} XP</p>
  <p><b>${tr('Expected time','예상 기간')}</b> ${t2.weeks[0]}–${t2.weeks[1]} ${tr('weeks','주')} · ${t2.hours[0]}–${t2.hours[1]} ${tr('hours','시간')}</p>
  <p><b>${tr('Starting level','시작 단계')}</b> ${L(startL)?L(startL).label:''}${top?` · ${tr('reaches','도달')} ${top.label}`:''}</p>
- ${top?`<p><b>${tr('US standards','미국 표준')}</b> ${top.actfl||''}</p>`:''}
+ ${top?`<p><b>${tr('US standards','미국 표준')}</b> ACTFL 2024: ${top.band||''}</p>`:''}
  ${seal[0]?`<p><b>${tr('Seal of Biliteracy','Seal of Biliteracy')}</b> ${seal[0]} (${seal[1]})</p>`:''}
  <p><small>${tr('For demonstration only; no application is submitted.','체험용 예시이며 제출되는 정보는 없습니다.')}</small></p>`;
  r.hidden=false;r.focus();
