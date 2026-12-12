@@ -130,7 +130,7 @@ dialog::backdrop{background:#0c2922b8}
 .qbody h5{margin:12px 0 4px;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:#4d6a5c}
 .qbody ul{margin:4px 0 6px;padding-left:18px}
 .qbody li{font-size:13.5px;margin:3px 0}
-.qbody .en{color:var(--muted);font-size:12.5px}
+.qbody .en{display:block;color:var(--muted);font-size:12.5px;margin-top:2px}
 .qbody .guide{background:#eef2e2;border-radius:7px;padding:8px 10px;font-size:13px;margin-top:10px}
 .mode{font-size:10.5px;font-weight:800;border-radius:4px;padding:3px 6px;background:#edf0e6;white-space:nowrap}
 .mode.rec{background:#dcebe4;color:#1f5340}.mode.pro{background:#f5e6c8;color:#6b4a12}
@@ -225,7 +225,7 @@ const PATHS=[{"id": "korea", "t": {"en": "Prepare to study in Korea", "ko": "한
 const ko={brand:'옵티오 한국어<br>월드랭귀지',navLevels:'단계',navQuests:'퀘스트',navModel:'학습 방식',navStandards:'표준',myPlan:'내 계획',explore:'퀘스트 둘러보기',tryPlan:'수강 계획 짜 보기',heroLabel:'온라인 한국어 · 멀리 가고 싶은 학생을 위해',hero:'한국어를 배우고,<br><em>증거를 남기세요.</em>',heroDesc:'한글 첫 글자부터 문학 비평까지 여섯 단계. 퀘스트마다 안내판, 리포트, 팟캐스트, 강연처럼 직접 만든 결과물이 남습니다. 선생님이 읽고, 다시 고치고, 그 과정이 기록이 됩니다.',demo:'교육과정 소개용 페이지입니다. 이 사이트는 학점·성적·수료증을 발급하지 않습니다.',atlasTitle:'한국어 배움 지도',atlasFoot:'언어 · 증거 · 학점',atlasSeoul:'대한민국 서울',snap1:'6단계',snap1d:'한글부터 C1·C2까지',snap2:'21개 퀘스트',snap2d:'증거가 남는 63개 태스크',snap3:'9,000 XP',snap3d:'2,000 XP = 1학점',snap4:'4.5학점',snap4d:'World Languages',lvlLabel:'여섯 단계',lvlTitle:'내 자리에서 시작하세요.',lvlIntro:'Pre-A1과 A1, A2는 각 0.5학점, B1부터는 각 1.0학점입니다. 단계를 열면 무엇을 할 수 있게 되는지, 얼마나 걸리는지, 어떤 퀘스트가 있는지 보입니다.',qLabel:'퀘스트',qTitle:'만들어 내는 스물한 가지.',qIntro:'단계나 언어 활동의 종류로 걸러 보고, 퀘스트를 열어 세 개의 태스크를 읽어 보세요. 마음에 드는 것은 계획에 담을 수 있습니다.',modelTitle:'강의는 없습니다.<br>과제, 피드백, 수정.',modelIntro:'좌석 시간도, 시험 주간도 없습니다. 자기 속도로 퀘스트를 지나가며 증거를 내고, 서면 기준을 넘을 때까지 고칩니다.',stdLabel:'미국 표준, 쉬운 말로',stdTitle:'어디로 이어지나.',stdIntro:'미국 학교가 읽을 수 있도록 설계했습니다. ACTFL 표준, Can-Do 문장, 2024 숙달도 지침, Seal of Biliteracy에 답합니다.',sealH1:'Seal of Biliteracy 단계',sealH2:'대개 요구되는 숙달도',sealH3:'AAPPL',sealH4:'Avant STAMP 4S',sealH5:'옵티오 준비',sealB1:'최소 기준',sealB2:'둘째 단계',sealB3:'셋째 단계',sealC1:'A2를 마치고 B1에서 시간 제한 연습',sealC2:'B1을 마치고 B2에서 즉흥 말하기',sealC3:'B2를 마치고 C1·C2에서 논증과 질의응답',sealNote:'주마다 요건이 다르고, 인증은 주나 학구가 발급합니다. 감독 아래 치른 AAPPL이나 STAMP 점수만 인증이 되며, 교육과정은 그 준비를 맡습니다.',pathLabel:'세 가지 입구',pathTitle:'출발점을 골라 보세요.',pathIntro:'각 경로는 바꿀 수 있는 예시 계획을 엽니다. 퀘스트를 바꾸고, 단계를 빼고, 더할 수 있습니다.',resLabel:'무료 학습 자료',resDesc:'무료 안내 책자가 여섯 플랫폼과 각각의 쓰임을 모았습니다. 단계를 고르기 전에 한 번 읽어 보세요.',resBtn:'안내 책자 열기',faqTitle:'알아 두면 좋은 것',foot:'장은경이 설계한 교육과정 소개 페이지입니다. 이 페이지로는 등록, 공식 학점, 자격이 발급되지 않습니다. 학점 인정은 받는 학교가 정합니다.',top:'맨 위로 ↑',planIntro:'목표를 고르고 담아 둔 단계와 퀘스트를 확인해 보세요. 학점, XP, 예상 기간이 계산됩니다. 어디에도 전송되지 않습니다.',goal:'목표',start:'시작 단계',selected:'담은 것',makePlan:'내 계획 만들기',clear:'비우기',viewLevel:'단계 열기',viewQuest:'퀘스트 열기',saveLvl:'단계 담기',removeLvl:'단계 빼기',saveQ:'퀘스트 담기',removeQ:'퀘스트 빼기',all:'전체',credits:'학점',weeks:'주',hours:'시간',quests:'퀘스트',tasks:'태스크',goals:'이 단계를 마치면',noPlan:'아직 담은 것이 없습니다. 시작 단계만으로도 계획을 만들 수 있습니다.',next:'다음 걸음',est:'예상',sealReady:'인증 준비',modeAll:'모든 양식',modeRec:'이해',modePro:'산출',modeInt:'상호작용',modeMed:'중재',add:'계획에 담았습니다',removed:'계획에서 뺐습니다',empty:'조건에 맞는 퀘스트가 없습니다.'};
 const $=id=>document.getElementById(id), langButton=$('lang');
 const originals=new Map([...document.querySelectorAll('[data-t],[data-h]')].map(el=>[el,el.innerHTML]));
-let lang=0,filter='all',modeFilter='all',selected=new Set(),timer;
+let lang=0,filter='all',modeFilter='all',selected=new Set(),timer,lastLevel=null,lastQuest=null;
 const tr=(en,k)=>lang?k:en;
 const pair=x=>x[lang?'ko':'en'];
 const L=id=>DATA.levels.find(x=>x.id===id);
@@ -282,7 +282,7 @@ const levelSelected=id=>{const l=L(id);return !!l&&l.questIds.length>0&&l.questI
 function toggleLevel(id){const l=L(id);if(!l)return;const all=levelSelected(id);l.questIds.forEach(q=>all?selected.delete(q):selected.add(q));announce(`${l.label} · ${all?tr('removed','뺐습니다'):tr('added','담았습니다')}`);refreshButtons();renderBasket();}
 function toggleQuest(id){const q=Q(id);if(!q)return;const yes=selected.has(id);yes?selected.delete(id):selected.add(id);announce(`${pair(q)} · ${yes?tr('Removed','뺐습니다'):tr('Added','담았습니다')}`);refreshButtons();renderBasket();}
 function announce(s){$('toast').textContent=s;clearTimeout(timer);timer=setTimeout(()=>$('toast').textContent='',2400);}
-function openLevel(id){const l=L(id);if(!l)return;
+function openLevel(id){const l=L(id);if(!l)return;lastLevel=id;
  $('levelTitle').textContent=`${l.label} · ${pair(l)}`;
  $('levelBody').innerHTML=`<div class="quest-meta">${factChips(l)}${l.weeks[1]?`<span class="fact">${l.hours[0]}–${l.hours[1]} ${tr('hours','시간')}</span>`:''}</div>
  <p style="margin:0 0 10px;color:var(--muted);font-size:14px">${l.blurb[lang?'ko':'en']} · ${l.weeks[0]}–${l.weeks[1]} ${tr('weeks','주')} · ${l.hours[0]}–${l.hours[1]} ${tr('hours','시간')}</p>
@@ -292,13 +292,13 @@ function openLevel(id){const l=L(id);if(!l)return;
  <h3 style="margin:14px 0 6px;font-size:16px">${tr('Quests','퀘스트')}</h3>
  <ul style="margin:0;padding-left:18px;font-size:14px">${l.questIds.map(qid=>{const q=Q(qid);return `<li style="margin:5px 0"><button class="textbtn" type="button" data-quest="${qid}">Q${q.no} · ${pair(q)}</button> <span class="xp">${fmt(q.xp)} XP</span></li>`;}).join('')}</ul>
  <div class="dialog-actions"><button class="btn dark" type="button" data-save-level="${id}">${tr('Add this level to my plan','이 단계를 계획에 담기')}</button><button class="btn" type="button" data-plan>${tr('Open my plan','내 계획 열기')}</button></div>`;
- refreshButtons();$('levelDialog').showModal();}
-function openQuest(id){const q=Q(id);if(!q)return;const l=L(q.level);
+ refreshButtons();if(!$('levelDialog').open)$('levelDialog').showModal();}
+function openQuest(id){const q=Q(id);if(!q)return;lastQuest=id;const l=L(q.level);
  $('questTitle').textContent=`Q${q.no} · ${pair(q)}`;
  $('questBody').innerHTML=`<div class="quest-meta"><span class="tag">${l?l.label:''}</span><span class="fact">${q.taskIds.length} ${tr('tasks','태스크')}</span><span class="fact">${fmt(q.xp)} XP</span><span class="fact">${(q.xp/2000).toFixed(2)} ${tr('credit','학점')}</span></div>
  ${q.taskIds.map(tid=>{const t=T(tid);if(!t)return '';return `<details class="qtask"><summary><span class="num">${t.num}</span><h4>${pair(t)}</h4><span class="mode ${t.modeKey}">${modeLabel(t.modeKey)}</span><span class="xp">${t.xp} XP</span></summary><div class="qbody">${block(tr('Activities','활동'),t.activities)}${block(tr('Evidence you submit','필수 증거'),t.evidence)}${block(tr('How it passes','서면 통과 기준'),t.criteria)}${t.guide&&t.guide[lang?'ko':'en']?`<p class="guide">${t.guide[lang?'ko':'en']}</p>`:''}</div></details>`;}).join('')}
  <div class="dialog-actions"><button class="btn dark" type="button" data-save-quest="${id}">${tr('Add this quest to my plan','이 퀘스트를 계획에 담기')}</button><button class="btn" type="button" data-plan>${tr('Open my plan','내 계획 열기')}</button></div>`;
- refreshButtons();$('questDialog').showModal();}
+ refreshButtons();if(!$('questDialog').open)$('questDialog').showModal();}
 function block(title,cell){const k=lang?'ko':'en',o=lang?'en':'ko';if(!cell[k]||!cell[k].length)return '';
  return `<h5>${title}</h5><ul>${cell[k].map(li=>`<li>${li}${cell[o]&&cell[o][cell[k].indexOf(li)]&&cell[o].length===cell[k].length?` <span class="en">${cell[o][cell[k].indexOf(li)]}</span>`:''}</li>`).join('')}</ul>`;}
 function basketGroups(){const map=new Map();[...selected].forEach(qid=>{const q=Q(qid);if(!q)return;if(!map.has(q.level))map.set(q.level,[]);map.get(q.level).push(q);});return map;}
@@ -344,7 +344,8 @@ document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)r
 function openPlan(path){if($('levelDialog').open)$('levelDialog').close();if($('questDialog').open)$('questDialog').close();
  if(path){$('goal').value=path.id;$('start').value=path.start;selected=new Set();path.quests.forEach(q=>{if(Q(q))selected.add(q);});refreshButtons();}
  renderBasket();$('planner').showModal();}
-langButton.addEventListener('click',()=>{lang^=1;updateStatic();renderLevels();renderFilters();renderQuests();renderAux();renderBasket();});
+langButton.addEventListener('click',()=>{lang^=1;updateStatic();renderLevels();renderFilters();renderQuests();renderAux();renderBasket();
+ if($('levelDialog').open&&lastLevel)openLevel(lastLevel);if($('questDialog').open&&lastQuest)openQuest(lastQuest);});
 $('backQuests').addEventListener('click',()=>{$('planner').close();location.hash='quests';const f=document.querySelector('[data-filter][aria-pressed="true"]');if(f)f.focus({preventScroll:true});});
 $('clearPlan').addEventListener('click',()=>{selected.clear();refreshButtons();renderBasket();announce(tr('Plan cleared','계획을 비웠습니다'));});
 $('planForm').addEventListener('change',()=>$('result').hidden=true);
