@@ -121,7 +121,8 @@ dialog::backdrop{background:#0c2922b8}
 .goalbox{background:#eef2e2;border:1px solid var(--line);border-radius:8px;padding:10px 12px;font-size:13px;color:var(--muted);margin:12px 0}
 .quest-meta{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px}
 .qtask{border:1px solid var(--line);border-radius:9px;background:#fbfbf3;margin:0 0 9px}
-.qtask>summary{display:flex;justify-content:space-between;gap:10px;align-items:center;padding:11px 13px;list-style:none}
+.qtask>summary{display:flex;justify-content:space-between;gap:10px;align-items:center;padding:11px 13px;list-style:none;flex-wrap:wrap}
+.qtask h4{flex:1 1 60%}
 .qtask>summary::-webkit-details-marker{display:none}
 .qtask[open]>summary{border-bottom:1px solid var(--line)}
 .qtask .num{font:normal 15px var(--serif);color:#3b634b;min-width:38px}
@@ -141,7 +142,8 @@ dialog::backdrop{background:#0c2922b8}
 :lang(ko) .display em{font-weight:inherit;font-style:normal}
 :lang(ko) .heading{font-size:clamp(34px,4vw,53px)}
 @media(max-width:960px){.wrap{width:calc(100% - 48px)}.navlinks{gap:13px}.hero{gap:24px}.atlas{min-height:330px}.hero p.desc{font-size:16px}.model-grid{gap:30px}}
-@media(max-width:720px){.wrap{width:calc(100% - 32px)}.nav{flex-wrap:wrap;gap:10px;padding:13px 0}
+@media(max-width:720px){.qtask>summary{gap:6px}.qtask h4{flex:1 1 100%;order:3;font-size:14px}
+.wrap{width:calc(100% - 32px)}.nav{flex-wrap:wrap;gap:10px;padding:13px 0}
 .navlinks{order:3;width:100%;border-top:1px solid var(--line);padding-top:8px;justify-content:space-between;gap:8px;font-size:13px}
 .hero{grid-template-columns:1fr;padding:34px 0 22px;gap:23px}.display{font-size:clamp(50px,11vw,77px);margin-bottom:16px}
 .atlas{min-height:0}.atlas-head,.atlas-foot{padding:11px 13px;font-size:9px}
