@@ -353,6 +353,7 @@ $('clearPlan').addEventListener('click',()=>{selected.clear();refreshButtons();r
 $('planForm').addEventListener('change',()=>$('result').hidden=true);
 $('planForm').addEventListener('submit',e=>{e.preventDefault();buildPlan();});
 renderLevels();renderFilters();renderQuests();renderAux();renderBasket();
+if(new URLSearchParams(location.search).get('lang')==='ko'&&!lang)langButton.click();
 </script>
 </body>
 </html>
